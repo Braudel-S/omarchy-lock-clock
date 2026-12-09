@@ -1,0 +1,11 @@
+Lock Clock is a derivative work of the Omarchy lock screen plugin
+(shell/plugins/lock) from https://github.com/omacom/omarchy, Copyright (c)
+David Heinemeier Hansson, used under the MIT License.
+
+FingerprintModel.js and poster.sh are unmodified from upstream (Omarchy 4.6.0).
+StockLockView.qml is upstream's LockView.qml, also unmodified. Service.qml is
+upstream's with one change: backgroundService is null instead of a lookup of
+omarchy.background, which Omarchy does not allow a third-party plugin to make.
+LockView.qml is Lock Clock's own file: it extends StockLockView with a localized
+date and a digital clock at the top of the screen. No authentication code was
+changed.
